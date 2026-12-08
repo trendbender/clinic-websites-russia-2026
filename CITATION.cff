@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Если вы используете эти данные, сошлитесь на исследование."
+title: "Сайты клиник России 2026: инструменты на главных страницах (выпуск 2026-11 r11)"
+authors:
+  - name: "КлиентЛаб"
+    website: "https://klientlab.ru"
+type: dataset
+date-released: 2026-11-30
+license: CC-BY-4.0
+url: "https://klientlab.ru/issledovaniya/sajty-klinik-rossii-2026/"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24688817
+    description: "PDF-версия исследования на Zenodo"
+keywords:
+  - клиники
+  - сайты клиник
+  - медицинский маркетинг
+  - веб-аналитика
+  - healthcare websites
+  - Russia

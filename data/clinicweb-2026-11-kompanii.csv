@@ -1,0 +1,242 @@
+domain,company,country,purpose
+yandex.ru,Яндекс,Россия,Аналитика и реклама
+yandex.com,Яндекс,Россия,Аналитика и реклама
+yastatic.net,Яндекс,Россия,"Шрифты, библиотеки, CDN"
+yandex.net,Яндекс,Россия,Карты и видео
+webvisor.org,Яндекс,Россия,Аналитика и реклама
+yandexcloud.net,Яндекс,Россия,"Шрифты, библиотеки, CDN"
+yandex.st,Яндекс,Россия,"Шрифты, библиотеки, CDN"
+yandex.by,Яндекс,Россия,Аналитика и реклама
+yandex.kz,Яндекс,Россия,Аналитика и реклама
+yandex.uz,Яндекс,Россия,Аналитика и реклама
+ya.ru,Яндекс,Россия,Аналитика и реклама
+googleapis.com,Google,США,"Шрифты, библиотеки, CDN"
+gstatic.com,Google,США,"Шрифты, библиотеки, CDN"
+google.com,Google,США,Аналитика и реклама
+google.de,Google,США,Аналитика и реклама
+google.ru,Google,США,Аналитика и реклама
+googletagmanager.com,Google,США,Аналитика и реклама
+google-analytics.com,Google,США,Аналитика и реклама
+doubleclick.net,Google,США,Аналитика и реклама
+googlesyndication.com,Google,США,Аналитика и реклама
+googleadservices.com,Google,США,Аналитика и реклама
+youtube.com,Google,США,Карты и видео
+youtube-nocookie.com,Google,США,Карты и видео
+ytimg.com,Google,США,Карты и видео
+googleusercontent.com,Google,США,"Шрифты, библиотеки, CDN"
+ggpht.com,Google,США,Карты и видео
+withgoogle.com,Google,США,Карты и видео
+recaptcha.net,Google,США,Защита и антибот
+mail.ru,VK,Россия,Аналитика и реклама
+vk.com,VK,Россия,Аналитика и реклама
+vk.ru,VK,Россия,Аналитика и реклама
+userapi.com,VK,Россия,"Шрифты, библиотеки, CDN"
+okcdn.ru,VK,Россия,Карты и видео
+ok.ru,VK,Россия,Аналитика и реклама
+vkvideo.ru,VK,Россия,Карты и видео
+vk-portal.net,VK,Россия,Аналитика и реклама
+cdn-vk.ru,VK,Россия,"Шрифты, библиотеки, CDN"
+vkuserphoto.ru,VK,Россия,Карты и видео
+mradx.net,VK,Россия,Аналитика и реклама
+apptracer.ru,VK,Россия,Аналитика и реклама
+vkuser.net,VK,Россия,"Шрифты, библиотеки, CDN"
+facebook.net,Meta,США,Аналитика и реклама
+facebook.com,Meta,США,Аналитика и реклама
+instagram.com,Meta,США,Карты и видео
+fbcdn.net,Meta,США,"Шрифты, библиотеки, CDN"
+cloudflare.com,Cloudflare,США,"Шрифты, библиотеки, CDN"
+cloudflareinsights.com,Cloudflare,США,Аналитика и реклама
+jsdelivr.net,jsDelivr,зарубежная,"Шрифты, библиотеки, CDN"
+unpkg.com,unpkg,зарубежная,"Шрифты, библиотеки, CDN"
+bootstrapcdn.com,BootstrapCDN,зарубежная,"Шрифты, библиотеки, CDN"
+jquery.com,jQuery CDN,зарубежная,"Шрифты, библиотеки, CDN"
+fontawesome.com,Font Awesome,США,"Шрифты, библиотеки, CDN"
+w.org,WordPress.org,зарубежная,"Шрифты, библиотеки, CDN"
+wp.com,Automattic,США,"Шрифты, библиотеки, CDN"
+gravatar.com,Automattic,США,"Шрифты, библиотеки, CDN"
+amazonaws.com,Amazon,США,"Шрифты, библиотеки, CDN"
+cloudfront.net,Amazon,США,"Шрифты, библиотеки, CDN"
+sentry-cdn.com,Sentry,США,Аналитика и реклама
+amplitude.com,Amplitude,США,Аналитика и реклама
+twitter.com,X (Twitter),США,Аналитика и реклама
+pinterest.com,Pinterest,США,Аналитика и реклама
+vimeo.com,Vimeo,США,Карты и видео
+dropboxusercontent.com,Dropbox,США,"Шрифты, библиотеки, CDN"
+dropbox.com,Dropbox,США,"Шрифты, библиотеки, CDN"
+github.io,GitHub,США,"Шрифты, библиотеки, CDN"
+wikimedia.org,Wikimedia,зарубежная,"Шрифты, библиотеки, CDN"
+openstreetmap.org,OpenStreetMap,зарубежная,Карты и видео
+icons8.com,Icons8,зарубежная,"Шрифты, библиотеки, CDN"
+bunny.net,BunnyCDN,зарубежная,"Шрифты, библиотеки, CDN"
+plyr.io,Plyr,зарубежная,"Шрифты, библиотеки, CDN"
+opera.com,Opera,не проверено,Аналитика и реклама
+wixstatic.com,Wix,Израиль,Конструктор и хостинг
+parastorage.com,Wix,Израиль,Конструктор и хостинг
+wix.com,Wix,Израиль,Конструктор и хостинг
+wixapps.net,Wix,Израиль,Конструктор и хостинг
+cleantalk.org,CleanTalk,зарубежная,Защита и антибот
+getbutton.io,GetButton,зарубежная,Виджеты для пациентов
+tildacdn.com,Tilda,Россия,Конструктор и хостинг
+tildaapi.com,Tilda,Россия,Конструктор и хостинг
+tilda.ws,Tilda,Россия,Конструктор и хостинг
+tildacdn.pub,Tilda,Россия,Конструктор и хостинг
+tildacdn.info,Tilda,Россия,Конструктор и хостинг
+tildacdn.one,Tilda,Россия,Конструктор и хостинг
+tildaapi.one,Tilda,Россия,Конструктор и хостинг
+megagroup.ru,Мегагрупп,Россия,Конструктор и хостинг
+creatium.io,Creatium,Россия,Конструктор и хостинг
+creatium.ru,Creatium,Россия,Конструктор и хостинг
+craftum.com,Craftum,Россия,Конструктор и хостинг
+ucoz.net,uCoz,Россия,Конструктор и хостинг
+taplink.st,Taplink,Россия,Конструктор и хостинг
+taplink.cc,Taplink,Россия,Конструктор и хостинг
+1cbit.ru,1С-Битрикс,Россия,Конструктор и хостинг
+bitrix.info,1С-Битрикс,Россия,Аналитика и реклама
+bitrix24.ru,Битрикс24,Россия,Виджеты для пациентов
+b24u.ru,Битрикс24,Россия,Виджеты для пациентов
+ctd-crm-portal.ru,Битрикс24,Россия,Виджеты для пациентов
+reg.ru,Рег.ру,Россия,Конструктор и хостинг
+beget.com,Бегет,Россия,Конструктор и хостинг
+selstorage.ru,Selectel,Россия,"Шрифты, библиотеки, CDN"
+selcdn.ru,Selectel,Россия,"Шрифты, библиотеки, CDN"
+selcdn.net,Selectel,Россия,"Шрифты, библиотеки, CDN"
+cdnvideo.ru,CDNvideo,Россия,"Шрифты, библиотеки, CDN"
+tw1.ru,Timeweb,Россия,Конструктор и хостинг
+gosuslugi.ru,Госуслуги,Россия,Госсервисы
+gov.ru,Госсервисы,Россия,Госсервисы
+gov.spb.ru,Госсервисы,Россия,Госсервисы
+mos.ru,Госсервисы,Россия,Госсервисы
+mosgorzdrav.ru,Госсервисы,Россия,Госсервисы
+rosminzdrav.ru,Госсервисы,Россия,Госсервисы
+mznn.ru,Госсервисы,Россия,Госсервисы
+zdrav-nnov.ru,Госсервисы,Россия,Госсервисы
+miackuban.ru,Госсервисы,Россия,Госсервисы
+mzrb.ru,Госсервисы,Россия,Госсервисы
+rzd-medicine.ru,РЖД-Медицина,Россия,Конструктор и хостинг
+lidrekon.ru,Lidrekon,Россия,Виджеты для пациентов
+finevision.ru,Finevision,Россия,Виджеты для пациентов
+calltouch.ru,Calltouch,Россия,Аналитика и реклама
+ab-ct.ru,Calltouch,Россия,Аналитика и реклама
+uiscom.ru,UIS / CoMagic,Россия,Аналитика и реклама
+comagic.ru,UIS / CoMagic,Россия,Аналитика и реклама
+callibri.ru,Callibri,Россия,Аналитика и реклама
+mango-office.ru,Mango Office,Россия,Аналитика и реклама
+roistat.com,Roistat,Россия,Аналитика и реклама
+gudok.tel,Гудок,Россия,Аналитика и реклама
+calltracking.ru,Calltracking.ru,Россия,Аналитика и реклама
+callkeeper.ru,CallKeeper,Россия,Виджеты для пациентов
+alloka.ru,Alloka,Россия,Аналитика и реклама
+calltracker.pro,Calltracker,Россия,Аналитика и реклама
+novofon.ru,Новофон,Россия,Аналитика и реклама
+zadarma.com,Zadarma,зарубежная,Виджеты для пациентов
+yadro.ru,LiveInternet,Россия,Аналитика и реклама
+tns-counter.ru,Mediascope,Россия,Аналитика и реклама
+top100.ru,Рамблер,Россия,Аналитика и реклама
+rambler.ru,Рамблер,Россия,Аналитика и реклама
+sputnik.ru,Ростелеком,Россия,Аналитика и реклама
+adriver.ru,AdRiver,Россия,Аналитика и реклама
+acint.net,Acint,не проверено,Аналитика и реклама
+hybrid.ai,Hybrid,не проверено,Аналитика и реклама
+targetads.io,TargetAds,не проверено,Аналитика и реклама
+mts.ru,МТС,Россия,Аналитика и реклама
+digitaltarget.ru,Digital Target,Россия,Аналитика и реклама
+buzzoola.com,Buzzoola,Россия,Аналитика и реклама
+betweendigital.com,Between Digital,Россия,Аналитика и реклама
+otm-r.com,OTM,Россия,Аналитика и реклама
+aidata.io,Aidata,Россия,Аналитика и реклама
+kimberlite.io,Kimberlite,не проверено,Аналитика и реклама
+adhigh.net,AdHigh,не проверено,Аналитика и реклама
+silvermob.com,Silvermob,не проверено,Аналитика и реклама
+upravel.com,Upravel,не проверено,Аналитика и реклама
+al-adtech.com,AL Adtech,не проверено,Аналитика и реклама
+weborama-tech.ru,Weborama,не проверено,Аналитика и реклама
+bumlam.com,Bumlam,не проверено,Аналитика и реклама
+new-programmatic.com,New Programmatic,не проверено,Аналитика и реклама
+nt.technology,NT Technology,не проверено,Аналитика и реклама
+uuidksinc.net,UUIDKS,не проверено,Аналитика и реклама
+onetarget.ru,OneTarget,не проверено,Аналитика и реклама
+rutarget.ru,RuTarget,Россия,Аналитика и реклама
+adsp.io,ADSP,не проверено,Аналитика и реклама
+linkssp.ru,LinkSSP,не проверено,Аналитика и реклама
+dynotech.io,Dynotech,не проверено,Аналитика и реклама
+bidderstack.com,Bidderstack,не проверено,Аналитика и реклама
+serving-sys.ru,Sizmek,не проверено,Аналитика и реклама
+360yield.com,Improve Digital,зарубежная,Аналитика и реклама
+smartcallback.ru,SmartCallBack,не проверено,Аналитика и реклама
+ussp.io,USSP,не проверено,Аналитика и реклама
+targetrtb.com,TargetRTB,не проверено,Аналитика и реклама
+ttarget.ru,TTarget,не проверено,Аналитика и реклама
+myweb3id.io,Myweb3id,не проверено,Аналитика и реклама
+admon.pro,Admon,не проверено,Аналитика и реклама
+ifedata.ru,Ifedata,не проверено,Аналитика и реклама
+arcspire.io,Arcspire,не проверено,Аналитика и реклама
+mpartner.digital,MPartner,не проверено,Аналитика и реклама
+wildberries.ru,Wildberries,Россия,Аналитика и реклама
+whiteboxdigital.ru,Whitebox Digital,не проверено,Аналитика и реклама
+gonet-ads.com,GoNet,не проверено,Аналитика и реклама
+intent.ai,Intent,не проверено,Аналитика и реклама
+shopnetic.com,Shopnetic,не проверено,Аналитика и реклама
+vigo.tech,Vigo,не проверено,Аналитика и реклама
+rtbcdn.ru,RTB House,не проверено,Аналитика и реклама
+dmp.one,DMP.one,не проверено,Аналитика и реклама
+click.ru,Click.ru,Россия,Аналитика и реклама
+clicktex.ru,Clicktex,не проверено,Аналитика и реклама
+clicktex.com,Clicktex,не проверено,Аналитика и реклама
+uidsync.net,UIDSync,не проверено,Аналитика и реклама
+sberlead.ru,СберЛид,Россия,Аналитика и реклама
+botfaqtor.ru,Botfaqtor,Россия,Защита и антибот
+killbot.ru,Killbot,Россия,Защита и антибот
+clickfraud.ru,Clickfraud,Россия,Защита и антибот
+servicepipe.tech,ServicePipe,Россия,Защита и антибот
+jivo.ru,Jivo,Россия,Виджеты для пациентов
+jivosite.com,Jivo,Россия,Виджеты для пациентов
+envybox.io,Envybox,Россия,Виджеты для пациентов
+whitesaas.com,Envybox,Россия,Виджеты для пациентов
+saas-support.com,Envybox,Россия,Виджеты для пациентов
+onicon.ru,Onicon,Россия,Виджеты для пациентов
+marquiz.ru,Marquiz,Россия,Виджеты для пациентов
+smartwidgets.ru,Smartwidgets,Россия,Виджеты для пациентов
+leadback.ru,LeadBack,Россия,Виджеты для пациентов
+me-talk.ru,MeTalk,Россия,Виджеты для пациентов
+qoopler.ru,Qoopler,Россия,Виджеты для пациентов
+talk-me.ru,Talk-Me,Россия,Виджеты для пациентов
+cloudim.ru,Cloudim,Россия,Виджеты для пациентов
+venyoo.ru,Venyoo,Россия,Виджеты для пациентов
+livetex.ru,LiveTex,Россия,Виджеты для пациентов
+redhelper.ru,RedHelper,Россия,Виджеты для пациентов
+verbox.ru,Verbox,Россия,Виджеты для пациентов
+qform.io,Qform,Россия,Виджеты для пациентов
+game-lead.ru,GameLead,Россия,Виджеты для пациентов
+uptolike.com,Uptolike,Россия,Виджеты для пациентов
+push-sdk.net,Push-уведомления,не проверено,Аналитика и реклама
+amocrm.ru,amoCRM,Россия,Виджеты для пациентов
+medflex.ru,Medflex,Россия,Виджеты для пациентов
+docdoc.ru,СберЗдоровье,Россия,Виджеты для пациентов
+yclients.ru,YCLIENTS,Россия,Виджеты для пациентов
+yclients.com,YCLIENTS,Россия,Виджеты для пациентов
+rnova.org,Renovatio,Россия,Виджеты для пациентов
+sqns.ru,SQNS,Россия,Виджеты для пациентов
+medods.ru,MEDODS,Россия,Виджеты для пациентов
+archimed-soft.ru,Архимед,Россия,Виджеты для пациентов
+1denta.ru,1Denta,Россия,Виджеты для пациентов
+gbooking.ru,GBooking,Россия,Виджеты для пациентов
+dikidi.ru,Dikidi,Россия,Виджеты для пациентов
+dikidi.net,Dikidi,Россия,Виджеты для пациентов
+reservi.ru,Reservi,Россия,Виджеты для пациентов
+klientiks.ru,Клиентикс,Россия,Виджеты для пациентов
+doctu.ru,Doctu,Россия,Виджеты для пациентов
+med-me.ru,MedMe,Россия,Виджеты для пациентов
+medrocket.ru,MedRocket,Россия,Виджеты для пациентов
+universecrm.ru,UniverseCRM,Россия,Виджеты для пациентов
+dental-is.pro,Dental-IS,Россия,Виджеты для пациентов
+myreviews.dev,MyReviews,Россия,Виджеты для пациентов
+reviewlab.ru,ReviewLab,Россия,Виджеты для пациентов
+tinkoff.ru,Т-Банк,Россия,Виджеты для пациентов
+rutube.ru,Rutube,Россия,Карты и видео
+kinescope.io,Kinescope,Россия,Карты и видео
+kinescopecdn.net,Kinescope,Россия,Карты и видео
+boomstream.com,Boomstream,Россия,Карты и видео
+telegram.org,Telegram,ОАЭ,Виджеты для пациентов
+beeline.ru,Билайн,Россия,Аналитика и реклама
+travellinecdn.com,TravelLine,Россия,Виджеты для пациентов
+tlintegration.ru,TravelLine,Россия,Виджеты для пациентов
